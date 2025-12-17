@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.road {
+  width: 100%;
+  height: 100vh;
+  background-color: #87ceeb;
+  position: relative;
+}
+
+.car {
+  width: 200px;
+  height: 60px;
+  background-color: red;
+  position: absolute;
+  bottom: 80px;
+  left: -220px;
+  border-radius: 10px;
+  animation: moveCar 4s linear forwards;
+}
+
+.top {
+  width: 120px;
+  height: 30px;
+  background-color: white;
+  position: absolute;
+  top: -30px;
+  left: 40px;
+}
+
+.wheel {
+  width: 35px;
+  height: 35px;
+  background-color: black;
+  border-radius: 50%;
+  position: absolute;
+  bottom: -18px;
+}
+
+.wheel1 {
+  left: 20px;
+}
+
+.wheel2 {
+  right: 20px;
+}
+
+@keyframes moveCar {
+  0% {
+    left: -220px;
+  }
+  100% {
+    left: calc(100vw - 250px);
+  }
+}
